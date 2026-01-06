@@ -44,7 +44,7 @@
                     <!-- Main Image -->
                     <div class="house_main_image mb-4">
                         @if($house->photos->count() > 0)
-                            <img src="{{ asset('storage/' . str_replace('public/', '', $house->photos->first()->Photo)) }}"
+                            <img src="{{ asset('storage/' .  $house->photos->first()->Photo) }}"
                                  alt="{{ $house->Title }}"
                                  style="width: 100%; height: 500px; object-fit: cover; border-radius: 10px;">
                         @else
@@ -61,7 +61,7 @@
                             <div class="row">
                                 @foreach($house->photos as $photo)
                                     <div class="col-md-4 col-sm-6 mb-3">
-                                        <img src="{{ url('storage/' . str_replace('public/', '', $photo->Photo)) }}"
+                                        <img src="{{ url('storage/' .$photo->Photo) }}"
                                              alt="{{ $photo->PhotoDescription }}"
                                              class="gallery-image"
                                              style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; cursor: pointer;">

@@ -14,6 +14,9 @@ class HouseData extends Model
         'SubTitle',
         'Price',
         'KeyWord',
+        'City',
+        'Address',
+        'Postal_code',
         'Location',
         'Description',
         'NoOfGuests',
@@ -25,6 +28,7 @@ class HouseData extends Model
         'HeatedPrivatePool',
         'PrivatePool',
         'SoakingTub',
+        'Owner'
     ];
     protected $table = 'housedata';
 
@@ -41,4 +45,14 @@ class HouseData extends Model
     {
         return $this->hasMany(Dateprice::class, 'housedata_id');
     }
+
+    public function housepremium()
+    {
+        return $this->hasOne(Housepremium::class, 'housedata_id');
+    }
+    public function user()
+    {
+        return $this->belongsTo(User::class, 'Owner');
+    }
+
 }

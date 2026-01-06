@@ -50,7 +50,7 @@
                     <div class="single_house">
                         <div class="house_thumb">
                             @if($house->photos->count() > 0)
-                                <img src="{{ asset('storage/' . str_replace('public/', '', $house->photos->first()->Photo)) }}" alt="{{ $house->Title }}" style="width: 100%; height: 250px; object-fit: cover;">
+                                <img src="{{ asset('storage/' . $house->photos->first()->Photo)}}" alt="{{ $house->Title }}" style="width: 100%; height: 250px; object-fit: cover;">
                             @else
                                 <img src="{{ asset('img/rooms/1.png') }}" alt="{{ $house->Title }}" style="width: 100%; height: 250px; object-fit: cover;">
                             @endif

@@ -18,6 +18,15 @@ class Housereservation extends Model
         'PhoneNumber',
         'Email',
         'Comments',
+        'OwnerApproval',
+        'AdminApproval',
     ];
 
+    protected $table = 'housereservations';
+
+    
+    public function houseData()
+    {
+        return $this->belongsTo(HouseData::class, 'housedata_id');
+    }
 }

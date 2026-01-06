@@ -5,11 +5,11 @@
                     <div class="row align-items-center no-gutters">
                         <div class="col-xl-5 col-lg-6">
                             <div class="main-menu  d-none d-lg-block">
-                                <nav>
-                                    <ul id="navigation">
-                                        <li><a  href="/">home</a></li>
-                                        <li><a href="/houses">Houses</a></li>
+                                <nav >
+                                    <ul id="navigation" >
+                                        <li ><a  href="/">home</a></li>
                                         <li><a href="/about-us">About</a></li>
+                                        <li><a href="/show-Last-Minute-houses">Last Minute</a></li>
                                         <li><a href="#contact">
 <button type="button"  style=" all: unset; cursor: pointer;" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
  Contact Us
@@ -32,7 +32,7 @@
                             <div class="book_room">
 
                                 <div class="book_btn d-none d-lg-block">
-                                    <a class="btn btn-primary" href="/houses">Book Now</a>
+                                    <a class="btn btn-primary" href="/Register-New-User">Register as Owner</a>
                                 </div>
                             </div>
                         </div>

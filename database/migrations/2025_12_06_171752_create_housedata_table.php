@@ -16,7 +16,10 @@ return new class extends Migration
             $table->string('Title')->nullable();
             $table->string('SubTitle')->nullable();
             $table->string('Price')->nullable();
-            $table->string('KeyWord')->unique();
+            $table->string('KeyWord')->nullable()->unique();
+            $table->string('City')->nullable();
+            $table->string('Address')->nullable();
+            $table->string('Postal_code')->nullable();
             $table->string('Location')->nullable();
             $table->string('Description')->nullable();
             $table->string('NoOfGuests')->nullable();
@@ -28,6 +31,8 @@ return new class extends Migration
             $table->string('HeatedPrivatePool')->nullable();
             $table->string('PrivatePool')->nullable();
             $table->string('SoakingTub')->nullable();
+            $table->string('Owner')->nullable();
+            $table->string('Admin_Approval')->nullable();
             $table->timestamps();
         });
     }

@@ -15,7 +15,6 @@ return new class extends Migration
             $table->id();
             $table->unsignedBigInteger('housedata_id');
             $table->date('start_date');
-            $table->date('end_date');
             $table->decimal('price', 8, 2);
             $table->foreign('housedata_id')->references('id')->on('housedata')->onDelete('cascade');
             $table->timestamps();

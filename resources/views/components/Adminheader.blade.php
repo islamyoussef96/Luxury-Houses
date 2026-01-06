@@ -7,10 +7,27 @@
                             <div class="main-menu  d-none d-lg-block">
                                 <nav>
                                     <ul id="navigation">
-                                        <li><a class="active" href="/">home</a></li>
-                                        <li><a href="/houses">Houses</a></li>
-                                        <li><a href="/about-us">About</a></li>
-                                        <li><a href="/contact">Contact</a></li>
+                                        <li><a  href="/">home</a></li>
+                               <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Users
+          </a>
+          <ul class="dropdown-menu" style="background-color: #dad6d6;">
+            <li style=" width: 100%;padding:5px;"><a class="dropdown-item" href="/admin/users" style="color: #000; width: 100%;">Users</a></li>
+            <li  style=" width: 100%;padding:5px;"><a class="dropdown-item" href="/Register-New-User" style="color: #000;">Add User</a></li>
+          </ul>
+        </li>
+
+                                                                                        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Houses
+          </a>
+          <ul class="dropdown-menu" style="background-color: #dad6d6;">
+            <li style=" width: 100%;padding:5px;"><a class="dropdown-item" href="/admin/houses" style="color: #000; width: 100%;">Houses</a></li>
+            <li  style=" width: 100%;padding:5px;"><a class="dropdown-item" href="/AddHouseData" style="color: #000;">Add House</a></li>
+            <li  style=" width: 100%;padding:5px;"><a class="dropdown-item" href="/PremiumRequests" style="color: #000;">Premium Requests</a></li>
+          </ul>
+        </li>
                                     </ul>
                                 </nav>
                             </div>
@@ -18,7 +35,7 @@
                         <div class="col-xl-2 col-lg-2">
                             <div class="logo-img">
                                 <a href="/">
-                                    <img src="Layer0.png" width="200" alt="Logo">
+                                    <img src="{{ asset('Layer0.png') }}" width="200" alt="Logo">
                                 </a>
                             </div>
                         </div>

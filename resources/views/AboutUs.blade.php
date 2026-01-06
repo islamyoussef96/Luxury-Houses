@@ -46,7 +46,21 @@
 <body >
 <div class="container-fluid" >
     <!-- header-start -->
+    
+    @if (Auth()->user())
+
+   @if ( Auth()->user()->is_admin == 1)
+        @include('components.Adminheader')
+@elseif ( Auth()->user()->is_admin == 0)
+        @include('components.Usersheader')
+    @else
+
     @include('components.header')
+
+    @endif
+@else
+    @include('components.header')
+@endif
     <!-- header-end -->
 
 
