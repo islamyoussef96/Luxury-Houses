@@ -52,6 +52,11 @@ class AddHouseDatacontroller extends Controller
     {
         $query = HouseData::with('photos')->with('Housepremium');
 
+        // Filter by Location (Department)
+        if ($request->filled('Location')) {
+            $query->where('Location', $request->Location);
+        }
+
         // Filter by number of guests
         if ($request->filled('NoOfGuests')) {
             $query->where('NoOfGuests', '>=', $request->NoOfGuests);
@@ -85,6 +90,9 @@ class AddHouseDatacontroller extends Controller
         // Filter by Private Pool
         if ($request->filled('PrivatePool')) {
             $query->where('PrivatePool', $request->PrivatePool);
+        }
+                if ($request->filled('DogsAllowed')) {
+            $query->where('DogsAllowed', $request->DogsAllowed);
         }
 
         // Filter by Soaking Tub
@@ -145,6 +153,7 @@ class AddHouseDatacontroller extends Controller
         'AirConditioning' => $request->AirConditioning,
         'HeatedPrivatePool' => $request->HeatedPrivatePool,
         'PrivatePool' => $request->PrivatePool,
+        'DogsAllowed' => $request->DogsAllowed,
         'SoakingTub' => $request->SoakingTub,
         'Owner' => Auth::user()->id,
       ])->id;
@@ -269,6 +278,7 @@ class AddHouseDatacontroller extends Controller
             'AirConditioning' => $request->AirConditioning,
             'HeatedPrivatePool' => $request->HeatedPrivatePool,
             'PrivatePool' => $request->PrivatePool,
+            'DogsAllowed' => $request->DogsAllowed,
             'SoakingTub' => $request->SoakingTub,
         ]);
 

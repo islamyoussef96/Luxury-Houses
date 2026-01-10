@@ -196,6 +196,15 @@
             </select>
         </div>
 
+                            <div class="form-group mb-3">
+            <label for="dogs">Dogs Allowed</label>
+          <select class="form-select" aria-label="Default select example" id="dogs" name="DogsAllowed">
+  <option selected disabled>Open this select menu</option>
+  <option value="Yes" {{ old('DogsAllowed', $house->DogsAllowed) == 'Yes' ? 'selected' : '' }}>Yes</option>
+  <option value="No" {{ old('DogsAllowed', $house->DogsAllowed) == 'No' ? 'selected' : '' }}>No</option>
+</select>
+        </div>
+
         <div class="form-group mb-3">
             <label for="photos">Main Photo (Optional - leave empty to keep current)</label>
             <input type="file" class="form-control" id="photos" name="main_photo">

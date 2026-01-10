@@ -28,6 +28,7 @@ class HouseData extends Model
         'HeatedPrivatePool',
         'PrivatePool',
         'SoakingTub',
+        'DogsAllowed',
         'Owner'
     ];
     protected $table = 'housedata';

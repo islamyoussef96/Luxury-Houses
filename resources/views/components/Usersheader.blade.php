@@ -8,6 +8,7 @@
                                 <nav>
                                     <ul id="navigation">
                                         <li><a  href="/">home</a></li>
+                                        <li><a href="/blogs">View Blogs</a></li>
                                                 <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Houses
@@ -17,6 +18,7 @@
             <li  style=" width: 100%;padding:5px;"><a class="dropdown-item" href="/AddHouseData" style="color: #000;">Add House</a></li>
           </ul>
         </li>
+        <li><a href="/add-blog">Add Blog</a></li>
                                     </ul>
                                 </nav>
                             </div>

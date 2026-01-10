@@ -23,7 +23,13 @@ Route::get('/Login', function () {
     return view('Login');
 })->name('login');
 
+Route::get('/login-show', function () {
+    return view('Login');
+})->name('login.show');
+
 Route::post('/login-validate', [App\Http\Controllers\Login::class, 'CheckUser'])->name('login.validate');
+
+Route::post('/forgot-password', [App\Http\Controllers\Login::class, 'ForgotPasswordFN'])->name('password.forgot');
 
 
 
@@ -79,13 +85,16 @@ Route::post('/postPremiumSettings/{housepremiumId}', [OwnerDashboardcontroller::
 Route::get('/show-Last-Minute-houses', [LastMinuteController::class, 'showLastMinuteHouses'])->name('LastMinuteHouses');
 
 
-
-
-
-
-
-
-
+/************************************************************************************** */
+// Blog Routes
+Route::get('/blogs', [App\Http\Controllers\BlogController::class, 'viewApprovedBlogs'])->name('blogs.view');
+Route::get('/blog/{id}', [App\Http\Controllers\BlogController::class, 'show'])->name('blog.show');
+Route::get('/add-blog', [App\Http\Controllers\BlogController::class, 'create'])->name('blog.create')->middleware('auth');
+Route::post('/store-blog', [App\Http\Controllers\BlogController::class, 'store'])->name('blog.store')->middleware('auth');
+Route::get('/admin/blogs', [App\Http\Controllers\BlogController::class, 'index'])->name('admin.blogs.index')->middleware('auth');
+Route::post('/admin/blogs/approve/{id}', [App\Http\Controllers\BlogController::class, 'approve'])->name('blog.approve')->middleware('auth');
+Route::post('/admin/blogs/reject/{id}', [App\Http\Controllers\BlogController::class, 'reject'])->name('blog.reject')->middleware('auth');
+Route::delete('/admin/blogs/delete/{id}', [App\Http\Controllers\BlogController::class, 'destroy'])->name('blog.destroy')->middleware('auth');
 /************************************************************************************** */
 
 

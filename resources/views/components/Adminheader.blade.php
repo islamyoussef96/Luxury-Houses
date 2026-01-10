@@ -8,6 +8,7 @@
                                 <nav>
                                     <ul id="navigation">
                                         <li><a  href="/">home</a></li>
+                                        <li><a href="/blogs">Show Blogs</a></li>
                                <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Users
@@ -28,6 +29,8 @@
             <li  style=" width: 100%;padding:5px;"><a class="dropdown-item" href="/PremiumRequests" style="color: #000;">Premium Requests</a></li>
           </ul>
         </li>
+
+        <li><a href="/admin/blogs">Blogs</a></li>
                                     </ul>
                                 </nav>
                             </div>

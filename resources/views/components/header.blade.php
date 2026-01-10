@@ -9,6 +9,7 @@
                                     <ul id="navigation" >
                                         <li ><a  href="/">home</a></li>
                                         <li><a href="/about-us">About</a></li>
+                                        <li><a href="/blogs">Blogs</a></li>
                                         <li><a href="/show-Last-Minute-houses">Last Minute</a></li>
                                         <li><a href="#contact">
 <button type="button"  style=" all: unset; cursor: pointer;" data-bs-toggle="modal" data-bs-target="#staticBackdrop">

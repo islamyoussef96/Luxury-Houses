@@ -76,6 +76,9 @@
             <input type="Password" class="form-control " placeholder="Password"Name="password" aria-label="Password" aria-describedby="basic-addon2">
           </div>
 
+          <div class="mb-3 text-end">
+            <a href="#" data-bs-toggle="modal" data-bs-target="#forgotPasswordModal" style="color: #fff; text-decoration: none;">Forgot Password?</a>
+          </div>
 
           <button type="submit" class="btn btn-primary" > Login</button>
 
@@ -93,6 +96,32 @@
 
 
     </div>
+
+<!-- Forgot Password Modal -->
+<div class="modal fade" id="forgotPasswordModal" tabindex="-1" aria-labelledby="forgotPasswordModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="forgotPasswordModalLabel">Forgot Password</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <form method="POST" action="{{ route('password.forgot') }}">
+        @csrf
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="resetEmail" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="resetEmail" name="email" placeholder="Enter your email" required>
+            <div class="form-text">We'll send you a new password to this email address.</div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button type="submit" class="btn btn-primary">Reset Password</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
 
 </body>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>

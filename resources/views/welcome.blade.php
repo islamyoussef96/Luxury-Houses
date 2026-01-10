@@ -112,9 +112,131 @@
         <div class="row">
             <div class="col-12">
                 <h3 class="text-center mb-4" style="font-weight: 600; color: #1F1F1F;">Find Your Perfect Vacation Home</h3>
+                
+                <!-- Quick Filter Buttons -->
+                <div class="row mb-4">
+                    <div class="col-12 text-center">
+                        <a href="{{ route('houses.filter', ['PrivatePool' => 'Yes']) }}" class="boxed-btn3" style="margin: 10px; padding: 15px 40px; display: inline-block;">
+                            <i class="fa fa-tint"></i> Private Pool 
+                        </a>
+                        <a href="{{ route('houses.filter', ['DogsAllowed' => 'Yes']) }}" class="boxed-btn3" style="margin: 10px; padding: 15px 40px; display: inline-block;">
+                            <i class="fa fa-paw"></i> Dogs Allowed 
+                        </a>
+                    </div>
+                </div>
+                
                 <form action="{{ route('houses.filter') }}" method="GET" class="filter-form" style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
                     <div class="row">
                         <!-- Number of Guests -->
+
+
+
+<div class="col-md-4 mb-3">
+                            <div class="form-group">
+                            <label for="departmentFilter" class="form-label" style="font-weight: 500; color: #333;">Department</label>
+
+                                    <select class="form-select form-control" name="Location" id="departmentFilter">
+                                        <option value="">All Departments</option>
+                                        <option value="Ain">Ain</option>
+                                        <option value="Aisne">Aisne</option>
+                                        <option value="Allier">Allier</option>
+                                        <option value="Alpes-de-Haute-Provence">Alpes-de-Haute-Provence</option>
+                                        <option value="Hautes-Alpes">Hautes-Alpes</option>
+                                        <option value="Alpes-Maritimes">Alpes-Maritimes</option>
+                                        <option value="Ardèche">Ardèche</option>
+                                        <option value="Ardennes">Ardennes</option>
+                                        <option value="Ariège">Ariège</option>
+                                        <option value="Aube">Aube</option>
+                                        <option value="Aude">Aude</option>
+                                        <option value="Aveyron">Aveyron</option>
+                                        <option value="Bouches-du-Rhône">Bouches-du-Rhône</option>
+                                        <option value="Calvados">Calvados</option>
+                                        <option value="Cantal">Cantal</option>
+                                        <option value="Charente">Charente</option>
+                                        <option value="Charente-Maritime">Charente-Maritime</option>
+                                        <option value="Cher">Cher</option>
+                                        <option value="Corrèze">Corrèze</option>
+                                        <option value="Corse-du-Sud (Ajaccio)">Corse-du-Sud (Ajaccio)</option>
+                                        <option value="Corse-Haute (Bastia)">Corse-Haute (Bastia)</option>
+                                        <option value="Côte d'Or">Côte d'Or</option>
+                                        <option value="Côtes d'Armor">Côtes d'Armor</option>
+                                        <option value="Creuse">Creuse</option>
+                                        <option value="Dordogne">Dordogne</option>
+                                        <option value="Doubs">Doubs</option>
+                                        <option value="Drôme">Drôme</option>
+                                        <option value="Eure">Eure</option>
+                                        <option value="Eure-et-Loir">Eure-et-Loir</option>
+                                        <option value="Finistère">Finistère</option>
+                                        <option value="Gard">Gard</option>
+                                        <option value="Haute-Garonne">Haute-Garonne</option>
+                                        <option value="Gers">Gers</option>
+                                        <option value="Gironde">Gironde</option>
+                                        <option value="Hérault">Hérault</option>
+                                        <option value="Ille-et-Vilaine">Ille-et-Vilaine</option>
+                                        <option value="Indre">Indre</option>
+                                        <option value="Indre-et-Loire">Indre-et-Loire</option>
+                                        <option value="Isère">Isère</option>
+                                        <option value="Jura">Jura</option>
+                                        <option value="Landes">Landes</option>
+                                        <option value="Loir-et-Cher">Loir-et-Cher</option>
+                                        <option value="Loire">Loire</option>
+                                        <option value="Haute-Loire">Haute-Loire</option>
+                                        <option value="Loire-Atlantique">Loire-Atlantique</option>
+                                        <option value="Loiret">Loiret</option>
+                                        <option value="Lot">Lot</option>
+                                        <option value="Lot-et-Garonne">Lot-et-Garonne</option>
+                                        <option value="Lozère">Lozère</option>
+                                        <option value="Maine-et-Loire">Maine-et-Loire</option>
+                                        <option value="Manche">Manche</option>
+                                        <option value="Marne">Marne</option>
+                                        <option value="Haute-Marne">Haute-Marne</option>
+                                        <option value="Mayenne">Mayenne</option>
+                                        <option value="Moselle">Moselle</option>
+                                        <option value="Meuse">Meuse</option>
+                                        <option value="Morbihan">Morbihan</option>
+                                        <option value="Meurthe-et-Moselle">Meurthe-et-Moselle</option>
+                                        <option value="Nièvre">Nièvre</option>
+                                        <option value="Nord">Nord</option>
+                                        <option value="Oise">Oise</option>
+                                        <option value="Orne">Orne</option>
+                                        <option value="Pas-de-Calais">Pas-de-Calais</option>
+                                        <option value="Puy-de-Dôme">Puy-de-Dôme</option>
+                                        <option value="Pyrénées-Atlantiques">Pyrénées-Atlantiques</option>
+                                        <option value="Hautes-Pyrénées">Hautes-Pyrénées</option>
+                                        <option value="Pyrénées Orientales">Pyrénées Orientales</option>
+                                        <option value="Bas-Rhin">Bas-Rhin</option>
+                                        <option value="Haut-Rhin">Haut-Rhin</option>
+                                        <option value="Rhône">Rhône</option>
+                                        <option value="Haute-Saône">Haute-Saône</option>
+                                        <option value="Saône-et-Loire">Saône-et-Loire</option>
+                                        <option value="Sarthe">Sarthe</option>
+                                        <option value="Savoie">Savoie</option>
+                                        <option value="Haute-Savoie">Haute-Savoie</option>
+                                        <option value="Paris">Paris</option>
+                                        <option value="Seine-Maritime">Seine-Maritime</option>
+                                        <option value="Seine-et-Marne">Seine-et-Marne</option>
+                                        <option value="Yvelines">Yvelines</option>
+                                        <option value="Deux-Sèvres">Deux-Sèvres</option>
+                                        <option value="Somme">Somme</option>
+                                        <option value="Tarn">Tarn</option>
+                                        <option value="Tarn-et-Garonne">Tarn-et-Garonne</option>
+                                        <option value="Var">Var</option>
+                                        <option value="Vaucluse">Vaucluse</option>
+                                        <option value="Vendée">Vendée</option>
+                                        <option value="Vienne">Vienne</option>
+                                        <option value="Haute-Vienne">Haute-Vienne</option>
+                                        <option value="Vosges">Vosges</option>
+                                        <option value="Yonne">Yonne</option>
+                                        <option value="Territoire de Belfort">Territoire de Belfort</option>
+                                        <option value="Essonne">Essonne</option>
+                                        <option value="Hauts-de-Seine">Hauts-de-Seine</option>
+                                        <option value="Seine-Saint-Denis">Seine-Saint-Denis</option>
+                                        <option value="Val-de-Marne">Val-de-Marne</option>
+                                        <option value="Val-d'Oise">Val-d'Oise</option>
+                                    </select>
+                                </div>
+
+                                </div>
                         <div class="col-md-4 mb-3">
                             <label for="guests" class="form-label" style="font-weight: 500; color: #333;">Number of Guests</label>
                             <select name="NoOfGuests" id="guests" class="form-select form-control">
@@ -152,7 +274,17 @@
                                 <option value="4">4+</option>
                             </select>
                         </div>
+
+
+                        <div class="col-md-4 mb-3">
+                            <div class="form-group">
+                            <label for="ShowMoreFilters" class="form-label "style="font-weight: 500; color: #333;">More Filters</label>
+                            <input type="checkbox" data-bs-toggle="collapse" id="ShowMoreFilters" href="#moreFilters" role="button" aria-expanded="false" aria-controls="moreFilters" style="margin-left:10px; cursor: pointer;">  
+                            <label for="ShowMoreFilters" class="form-label "style="font-weight: 500; color: #333;">Show/Hide  More Filters     </label>
+
                     </div>
+                        </div>
+                            <div class="collapse mt-3" id="moreFilters">        
 
                     <div class="row mt-3">
                         <div class="col-12">
@@ -209,7 +341,8 @@
                             </div>
                         </div>
                     </div>
-
+                            </div>
+                    </div>
                     <div class="row mt-4">
                         <div class="col-12 text-center">
                             <button type="submit" class="boxed-btn3" style="padding: 15px 50px; font-size: 16px;">

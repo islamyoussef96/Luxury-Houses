@@ -271,6 +271,15 @@
 </select>
         </div>
 
+                    <div class="form-group mb-3">
+            <label for="dogs">Dogs Allowed</label>
+          <select class="form-select" aria-label="Default select example" id="dogs" name="DogsAllowed">
+  <option selected disabled>Open this select menu</option>
+  <option value="Yes">Yes</option>
+  <option value="No">No</option>
+</select>
+        </div>
+
 
 
         <div class="form-group mb-3">

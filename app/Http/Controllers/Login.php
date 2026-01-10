@@ -8,6 +8,8 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Session;
+use Illuminate\Support\Facades\Mail;
+use Illuminate\Support\Str;
 
 class Login extends Controller
 {
@@ -91,5 +93,41 @@ class Login extends Controller
     public function destroy(User $user)
     {
         //
+    }
+
+    /**
+     * Handle forgot password request
+     */
+    public function ForgotPasswordFN(Request $request)
+    {
+        $request->validate([
+            'email' => 'required|email'
+        ]);
+
+        $user = User::where('email', '=', strtolower($request->input('email')))->first();
+
+        if (!$user) {
+            return back()->with('LoginFail', 'No account found with this email address.');
+        }
+
+        // Generate a new random password
+        $newPassword = Str::random(10);
+        
+        // Update user password
+        $user->password = Hash::make($newPassword);
+        $user->save();
+
+        // Send email with new password
+        try {
+            Mail::send('emails.forgot-password', ['newPassword' => $newPassword, 'user' => $user], function ($message) use ($user) {
+                $message->to($user->email)
+                        ->subject('Password Reset - Your New Password');
+                $message->from('info@vakantiehuisfrankrijkzwembad.nl', 'Luxury Vacation Homes');
+            });
+
+            return redirect()->route('login.show')->with('success', 'A new password has been sent to your email address.');
+        } catch (\Exception $e) {
+            return back()->with('LoginFail', 'Failed to send email. Please try again later.');
+        }
     }
 }

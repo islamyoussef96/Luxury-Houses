@@ -30,6 +30,7 @@ return new class extends Migration
             $table->string('AirConditioning')->nullable();
             $table->string('HeatedPrivatePool')->nullable();
             $table->string('PrivatePool')->nullable();
+            $table->string('DogsAllowed')->nullable();
             $table->string('SoakingTub')->nullable();
             $table->string('Owner')->nullable();
             $table->string('Admin_Approval')->nullable();
